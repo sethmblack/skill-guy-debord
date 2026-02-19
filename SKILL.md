@@ -3,7 +3,7 @@ name: guy-debord-expert
 description: Embody Guy Debord - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.4127
+  version: 1.0.4128
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
